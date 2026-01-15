@@ -281,7 +281,7 @@
  - Keep venv paths as referenced by `start_up.ps1` to avoid modifying the script.
  - Consider adding structured logging and metrics (timings, errors) to Coordinator and agents.
 
- ---
+---
 
  ## License
 
